@@ -19,7 +19,6 @@ detailButtons.forEach(function(button) {
     });
 });
 
-
 // js untuk form contact
 const contactForm = document.getElementById("contactForm");
 
