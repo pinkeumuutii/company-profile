@@ -93,6 +93,14 @@ nav .navbar {
     transform: scaleX(1);
 }
 
+.nav-link.active {
+    color: var(--rose);
+}
+
+.nav-link.active::after {
+    transform: scaleX(1);
+}
+
 
 /* hero section */
 .hero .container {
@@ -128,7 +136,7 @@ nav .navbar {
     margin-top: 20px;
     margin-bottom: 30px;
     font-weight: 300;
-    font-size: 148x;
+    font-size: 14x;
     line-height: 1.5;
 }
 
@@ -459,6 +467,7 @@ form {
 .form-grup {
     display: flex;
     flex-direction: column;
+    margin-bottom: 20px;
 }
 
 .form-grup label {
@@ -495,7 +504,7 @@ form {
     background-color: var(--white);
 }
 
-button {
+.btn-submit {
     display: block;
     font-family: var(--body-font);
     font-size: 12px;
@@ -512,7 +521,7 @@ button {
     border-radius: 2px;
 }
 
-button:hover {
+.btn-submit:hover {
     background-color: var(--taupe);
     transform: translateY(-2px);
 }

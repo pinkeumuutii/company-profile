@@ -18,10 +18,10 @@
 
             <div class="menu-bar">
                 <ul>
-                    <li><a href="#home">HOME</a></li>
-                    <li><a href="#about">ABOUT</a></li>
-                    <li><a href="#collection">COLLECTION</a></li>
-                    <li><a href="#contact">CONTACT</a></li>
+                    <li><a href="#home" class="nav-link">HOME</a></li>
+                    <li><a href="#about" class="nav-link">ABOUT</a></li>
+                    <li><a href="#collection" class="nav-link">COLLECTION</a></li>
+                    <li><a href="#contact" class="nav-link">CONTACT</a></li>
                 </ul>
             </div>
         </div>
@@ -38,7 +38,7 @@
                     
                     <div class="line"></div>
                     <p class="description">MUTÉRA Parfum is crafted to bring out the best in you with elegant, long-lasting scents that leave a beautiful impression.</p>
-                    <a href="#collection" class="btn-utama">Shop Now</a>    
+                    <a href="#collection" class="btn-utama" id="shopNow">Shop Now</a>    
                 </div>
                 <div class="hero-image">
                     <img src="images/profile.jpg" alt="MUTÉRA PARFUM PROFILE">
@@ -88,7 +88,11 @@
                             <h4>Floral • Soft • Romantic</h4>
                             <p>A delicate floral fragrance for a soft and feminine impression.</p>
 
-                            <div class="btn-view"><a href="#">View Detail →</a></div>
+                            <div class="btn-view">
+                                <a href="#" class="detail-btn" data-product="Bloom">
+                                    View Detail →
+                                </a>
+                            </div>
                         </div>
                     </div>
 
@@ -100,7 +104,11 @@
                             <h4>Sweet • Elegant • Warm</h4>
                             <p>A warm and sweet scent that creates a graceful presence.</p>
 
-                            <div class="btn-view"><a href="#">View Detail →</a></div>
+                            <div class="btn-view">
+                                <a href="#" class="detail-btn" data-product="Velvet">
+                                    View Detail →
+                                </a>
+                            </div>
                         </div>
                     </div>
 
@@ -112,7 +120,11 @@
                             <h4>Woody • Bold • Mysterious</h4>
                             <p>A bold woody fragrance for a confident and mysterious character.</p>
 
-                            <div class="btn-view"><a href="#">View Detail →</a></div>
+                            <div class="btn-view">
+                                <a href="#" class="detail-btn" data-product="Noir">
+                                    View Detail →
+                                </a>
+                            </div>
                         </div>
                     </div>
 
@@ -124,7 +136,11 @@
                             <h4>Fresh • Clean • Bright</h4>
                             <p>A fresh and clean fragrance that feels bright and effortless.</p>
 
-                            <div class="btn-view"><a href="#">View Detail →</a></div>
+                            <div class="btn-view">
+                                <a href="#" class="detail-btn" data-product="Lumière">
+                                    View Detail →
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -141,7 +157,7 @@
                         Have a question? We'd love to hear from you.
                     </p>
 
-                    <form>
+                    <form id="contactForm">
                         <div class="satu-baris">
                             <div class="form-grup">
                                 <label for="name">Nama</label>
@@ -154,13 +170,12 @@
                             </div>   
                         </div>    
                         
-                        <br>
                         <div class="form-grup">
                             <label for="message">Message</label>
                             <textarea name="message" id="message" placeholder="Your Message"></textarea>
                         </div>
                         
-                        <button type="submit">Send Message</button>
+                        <button type="submit" class="btn-submit" id="submit">Send Message</button>
                     </form>
                 </div>
             </div>
@@ -222,5 +237,8 @@
             <p>© 2026 MUTÉRA Parfum. All Rights Reserved</p>
         </div>
     </footer>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
